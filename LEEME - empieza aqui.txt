@@ -1,0 +1,50 @@
+NAXA AIM SENSI DETECTOR (NASD)
+==============================
+Encuentra tu sensibilidad ideal de VALORANT jugando KovaaK's u open-aim. Gratis.
+
+PARA EMPEZAR (3 pasos)
+1. Instala Python 3: https://www.python.org/downloads/
+   IMPORTANTE: en el instalador marca la casilla "Add python.exe to PATH".
+   (Si ya tienes Python, salta este paso.)
+2. Descomprime esta carpeta donde quieras (por ejemplo en el Escritorio).
+   No lo abras desde dentro del .zip.
+3. Doble click en "Iniciar.pyw".
+   La primera vez instala un componente pequeño y tarda unos segundos.
+   Si Windows pregunta con qué abrirlo, elige "Python".
+
+QUÉ HAY EN LA CARPETA
+- Iniciar.pyw ............ abre el programa
+- LEEME - empieza aqui ... este archivo
+- programa\ .............. el código (no hace falta tocarlo). Ahí también se
+                           guardan tu configuración y la carpeta "resultados".
+
+CÓMO SE USA
+- Arriba eliges KovaaK's u open-aim (puedes cambiar cuando quieras).
+- Pestaña "Prueba guiada": pon tu DPI, la sens para empezar y un escenario.
+  El programa te dice qué sensibilidad poner. Cada ronda son 4 partidas
+  (A, B, B, A). Al final te da tu sens para VALORANT y te explica por qué.
+- Pestaña "Historial": tu progreso por escenario.
+- Pestaña "Qué significa cada dato": qué es cada estadística y por qué importa.
+
+KOVAAK'S
+- Pon la escala de sensibilidad en "Valorant" (Settings > Sensitivity).
+- No pauses las partidas de la prueba (las pausadas no cuentan).
+- Si no encuentra tu KovaaK's, usa "Cambiar carpeta" y elige
+  ...\steamapps\common\FPSAimTrainer\FPSAimTrainer\stats
+
+OPEN-AIM
+- Deja el programa abierto mientras juegas: open-aim no guarda la sens de cada
+  partida, así que el programa la anota en vivo.
+- Al terminar cada partida espera el pitido antes de cambiar la sensibilidad.
+  1 pitido = registrada · 2 pitidos = toca cambiar la sensibilidad.
+
+CONSEJOS
+- Elige un escenario ESTABLE en la lista (la suerte pesa menos).
+- Haz la prueba descansado y después de 5 min de calentamiento.
+- La sens final va tal cual en VALORANT. Úsala una semana antes de juzgarla.
+- Solo lee datos: no cambia nada de KovaaK's, open-aim ni VALORANT.
+
+¿PROBLEMAS?
+- "Iniciar.pyw" no hace nada -> no tienes Python o no marcaste "Add to PATH".
+  Reinstala Python marcando esa casilla.
+- Cuéntale a Naxa qué pasó (con una captura si puedes).

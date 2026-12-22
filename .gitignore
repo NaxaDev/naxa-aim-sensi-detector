@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+programa/config.json
+programa/sesion_*.json
+programa/resultados/
